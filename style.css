@@ -1056,6 +1056,10 @@ body {
   margin-bottom: 14px;
 }
 
+.exp-top:last-child {
+  margin-bottom: 0;
+}
+
 .exp-role {
   font-family: var(--font-display);
   font-size: 1.15rem;
@@ -1071,9 +1075,17 @@ body {
   margin-top: 4px;
 }
 
+.exp-location {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
 .exp-badge-group {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
